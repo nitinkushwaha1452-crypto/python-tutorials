@@ -48,7 +48,7 @@ I am an engineering student interested in programming, technology, and software 
 
 - **Programming Language:** Python
 - **Database:** SQL
-- **Tools:** VS Code, Jupyter Notebook
+- **Tools:** VS Code, Jupyter Notebook , Goggle Collab
 - **Areas of Interest:** Data Science, Machine Learning, Software Development
 
 ---
